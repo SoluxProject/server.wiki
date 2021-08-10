@@ -18,3 +18,19 @@
 | major | 전공 | String | |
 | pw | 비밀번호 | String | |
 | tel | 전화번호 |String | |
+
+### 성공
+```
+{
+    "success": true,
+    "message": "회원가입 성공"
+}
+```
+### 실패
+* 이미 존재하는 아이디
+```
+{
+    "success": false,
+    "message": "이미 존재하는 id 입니다."
+}
+```
