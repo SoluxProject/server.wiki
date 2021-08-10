@@ -1,8 +1,8 @@
-### [GET] TODO delete 기능 (승혜)
+### [POST] TODO delete 기능 (승혜)
 
 > | 메소드 | 경로 | 짧은 설명 |
 > |:---------:|:---------:|:---------:|
-> | GET | /todo/delete | 등록된 todo 삭제 |
+> | POST | /todo/delete | 등록된 todo 삭제 |
 
 ### 요청 예시
 ```
