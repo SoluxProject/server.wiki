@@ -27,6 +27,6 @@
 ```
 {
     "result": false,
-    "message": "비밀번호 변경 오류입니다."
+    "message": "email 변경 오류입니다."
 }
 ```
