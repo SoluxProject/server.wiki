@@ -27,6 +27,6 @@
 ```
 {
     "result": false,
-    "message": "major 변경 오류"
+    "message": "tel 변경 오류"
 }
 ```
