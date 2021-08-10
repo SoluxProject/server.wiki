@@ -6,7 +6,7 @@
 
 ### 요청 예시
 ```
-Axios.get("/todo/list")
+{baseURL}/todo/list
 ```
 
 **성공**
