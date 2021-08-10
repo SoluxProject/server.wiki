@@ -6,4 +6,5 @@
 > | POST | /auth/join | 회원가입 |
 
 ### 요청 예시
-` {baseURL}/auth/join`
+```{baseURL}/auth/join```
+
