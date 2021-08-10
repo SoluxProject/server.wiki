@@ -9,6 +9,7 @@
 
 ### 마이페이지
 * [GET - 마이페이지 유저 정보 조회 ( 서영 )](https://github.com/SoluxProject/server/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C-(-%EC%84%9C%EC%98%81-))
+
 ### TODO LIST
 * [GET - TODO 리스트 불러오기 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BGET%5D-TODO-LIST-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
 * [POST - TODO 추가 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-TODO-%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
@@ -19,4 +20,5 @@
 ### D-DAY
 * [GET - DDAY LIST 불러오기 (승혜)](https://github.com/SoluxProject/server/wiki/%5BGET%5D-DDAY-List-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
 * [POST - DDAY 추가 기능 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DDAY-%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
+[POST - DDAY 삭제 기능 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DDAY-%EC%82%AD%EC%A0%9C-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
 ### DAILY NOTE
