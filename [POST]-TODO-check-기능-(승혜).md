@@ -9,6 +9,7 @@
 {baseURL}/todo/check
 ```
 성공
+* 업데이트된 todo list 불러오기
 ```
 redirect('/todo/list');
 ```
