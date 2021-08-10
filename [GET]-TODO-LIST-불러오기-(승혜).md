@@ -12,12 +12,30 @@
 **성공**
 * todo list 존재
 ```
-return res.send(result);
+[
+    {
+        "todoid": "ex1",
+        "content": "투두 테스트",
+        "index": 2,
+        "date": "2021-08-05T15:00:00.000Z",
+        "check": 0
+    },
+    {
+        "todoid": "ex1",
+        "content": "D-Day 완성 ",
+        "index": 4,
+        "date": "2021-08-05T15:00:00.000Z",
+        "check": 0
+    }
+]
 ```
 
 * todo list 없음
 ```
-console.log('아직 daily 없음');
+{
+success : true,
+message: "todo list가 존재하지 않습니다."
+}
 ```
 
 
