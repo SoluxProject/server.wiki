@@ -7,6 +7,8 @@
 * [GET - 아이디 찾기 ( 서영 )](https://github.com/SoluxProject/server/wiki/%5BGET%5D-%EC%95%84%EC%9D%B4%EB%94%94-%EC%B0%BE%EA%B8%B0-(-%EC%84%9C%EC%98%81-))
 * [GET - 비밀번호 찾기 ( 서영 )](https://github.com/SoluxProject/server/wiki/%5BGET%5D-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%B0%BE%EA%B8%B0-(-%EC%84%9C%EC%98%81-))
 
+### 마이페이지
+
 ### TODO LIST
 * [GET - TODO 리스트 불러오기 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BGET%5D-TODO-LIST-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
 * [POST - TODO 추가 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-TODO-%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
