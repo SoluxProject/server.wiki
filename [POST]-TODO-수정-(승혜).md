@@ -15,5 +15,8 @@ redirect('/todo/list');
 실패
 * 수정 오류
 ```
-{success: false, message : "todo 수정 오류"}
+{
+success: false,
+message : "todo 수정 오류"
+}
 ```
