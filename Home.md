@@ -16,7 +16,7 @@
 * [POST - 마이페이지 전화번호 변경 (서영)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%84%ED%99%94%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD-(-%EC%84%9C%EC%98%81-))
 
 ### TODO LIST
-* [GET - TODO list 조회 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BGET%5D-TODO-LIST-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
+* [GET - TODO LIST 조회 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BGET%5D-TODO-LIST-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
 * [POST - TODO 추가 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-TODO-%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
 * [POST - TODO 삭제 ( 승혜 ) ](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-TODO-delete-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
 * [POST - TODO 수정 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-TODO-%EC%88%98%EC%A0%95-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
