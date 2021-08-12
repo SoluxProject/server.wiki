@@ -13,7 +13,7 @@
 |:--------|:--------:|--------:|--------:|
 | id | 아이디 | String | |
 | content | 내용 | String | |
-| content | 날짜 | Date | |
+| date | 날짜 | Date | |
 
 **성공**
 * 업데이트 된 dday list 불러오기
