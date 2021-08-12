@@ -31,4 +31,8 @@
 
 ### DAILY NOTE
 
-### TIMER
+### TIMER DAY
+* [GET - 개인 타이머 list 보여주기 (승혜)](https://github.com/SoluxProject/server/wiki/%5BGET%5D-%EA%B0%9C%EC%9D%B8-%ED%83%80%EC%9D%B4%EB%A8%B8-list-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
+* [POST - 당일 타이머 기록 갱신 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-%EB%8B%B9%EC%9D%BC-%ED%83%80%EC%9D%B4%EB%A8%B8-%EA%B8%B0%EB%A1%9D-%EA%B0%B1%EC%8B%A0-(%EC%8A%B9%ED%98%9C))
+
+### TIMER WEEK
