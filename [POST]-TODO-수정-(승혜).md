@@ -8,6 +8,13 @@
 ```
 {baseURL}/todo/change
 ```
+### 요청 바디
+| key | 설명 | 타입 | 비고 |
+|:--------|:--------:|:--------:|--------:|
+| index | 인덱스 | Int | |
+| content | 내용 | String | |
+
+
 성공
 ```
 redirect('/todo/list');
