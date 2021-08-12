@@ -16,23 +16,23 @@
 * [POST - 마이페이지 전화번호 변경 (서영)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%84%ED%99%94%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD-(-%EC%84%9C%EC%98%81-))
 
 ### TODO LIST
-* [GET - TODO 리스트 불러오기 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BGET%5D-TODO-LIST-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
+* [GET - TODO list 조회 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BGET%5D-TODO-LIST-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
 * [POST - TODO 추가 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-TODO-%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
 * [POST - TODO 삭제 ( 승혜 ) ](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-TODO-delete-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
 * [POST - TODO 수정 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-TODO-%EC%88%98%EC%A0%95-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
 * [POST - TODO 체크 ( 승혜 )](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-TODO-check-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
 
 ### D-DAY
-* [GET - DDAY LIST 불러오기 (승혜)](https://github.com/SoluxProject/server/wiki/%5BGET%5D-DDAY-List-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
-* [POST - DDAY 추가 기능 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DDAY-%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
-* [POST - DDAY 삭제 기능 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DDAY-%EC%82%AD%EC%A0%9C-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
-* [POST - DDAY 내용 수정 기능 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DDAY-%EB%82%B4%EC%9A%A9-%EC%88%98%EC%A0%95-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
-* [POST - DDAY 날짜 수정 기능 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DDAY-%EB%82%A0%EC%A7%9C-%EC%88%98%EC%A0%95-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
+* [GET - DDAY LIST 조회 (승혜)](https://github.com/SoluxProject/server/wiki/%5BGET%5D-DDAY-List-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
+* [POST - DDAY 추가 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DDAY-%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
+* [POST - DDAY 삭제 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DDAY-%EC%82%AD%EC%A0%9C-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
+* [POST - DDAY 내용 수정 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DDAY-%EB%82%B4%EC%9A%A9-%EC%88%98%EC%A0%95-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
+* [POST - DDAY 날짜 수정 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DDAY-%EB%82%A0%EC%A7%9C-%EC%88%98%EC%A0%95-%EA%B8%B0%EB%8A%A5-(%EC%8A%B9%ED%98%9C))
 
 ### DAILY NOTE
 
 ### TIMER DAY
-* [GET - 개인 타이머 list 보여주기 (승혜)](https://github.com/SoluxProject/server/wiki/%5BGET%5D-%EA%B0%9C%EC%9D%B8-%ED%83%80%EC%9D%B4%EB%A8%B8-list-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
+* [GET - 개인 타이머 list 조회 (승혜)](https://github.com/SoluxProject/server/wiki/%5BGET%5D-%EA%B0%9C%EC%9D%B8-%ED%83%80%EC%9D%B4%EB%A8%B8-list-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0-(%EC%8A%B9%ED%98%9C))
 * [POST - 당일 타이머 기록 갱신 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-%EB%8B%B9%EC%9D%BC-%ED%83%80%EC%9D%B4%EB%A8%B8-%EA%B8%B0%EB%A1%9D-%EA%B0%B1%EC%8B%A0-(%EC%8A%B9%ED%98%9C))
 
 ### TIMER WEEK
