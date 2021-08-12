@@ -23,13 +23,13 @@ redirect('/todo/list');
 ```
 {
 success: false,
-message : "todo check to 0 오류"
+message : "todo check to 1 오류"
 }
 ```
 * uncheck 오류
 ```
 {
 success: false,
-message : "todo check to 1 오류"
+message : "todo check to 0 오류"
 }
 ```
