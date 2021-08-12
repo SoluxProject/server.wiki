@@ -41,3 +41,4 @@
 * [POST - 당일 타이머 기록 갱신 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-%EB%8B%B9%EC%9D%BC-%ED%83%80%EC%9D%B4%EB%A8%B8-%EA%B8%B0%EB%A1%9D-%EA%B0%B1%EC%8B%A0-(%EC%8A%B9%ED%98%9C))
 
 ### TIMER WEEK
+* [GET - 주간 타이머 순위 조회 (서영)](https://github.com/SoluxProject/server/wiki/%5BGET%5D-%EC%A3%BC%EA%B0%84-%ED%83%80%EC%9D%B4%EB%A8%B8-%EC%88%9C%EC%9C%84-%EC%A1%B0%ED%9A%8C-(%EC%84%9C%EC%98%81))
