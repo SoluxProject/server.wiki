@@ -21,7 +21,7 @@ res.redirect('/todo/list');
 ```
 
 **실패**
-* delete 삭제
+* delete 오류
 ```
 {
 success : false,
