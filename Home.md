@@ -44,4 +44,8 @@
 * [GET - 주간 타이머 순위 조회 (서영)](https://github.com/SoluxProject/server/wiki/%5BGET%5D-%EC%A3%BC%EA%B0%84-%ED%83%80%EC%9D%B4%EB%A8%B8-%EC%88%9C%EC%9C%84-%EC%A1%B0%ED%9A%8C-(%EC%84%9C%EC%98%81))
 
 ### 시험 일정 관리
-* 
+* [GET - 시험일정 관리 조회 (승혜)](https://github.com/SoluxProject/server/wiki/%5BGET%5D-%EC%8B%9C%ED%97%98%EC%9D%BC%EC%A0%95-%EA%B4%80%EB%A6%AC-%EC%A1%B0%ED%9A%8C-(%EC%8A%B9%ED%98%9C))
+* [POST - 시험일정 관리 추가 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-%EC%8B%9C%ED%97%98%EC%9D%BC%EC%A0%95-%EA%B4%80%EB%A6%AC-%EC%B6%94%EA%B0%80-(%EC%8A%B9%ED%98%9C))
+* [POST - 시험일정 관리 삭제 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-%EC%8B%9C%ED%97%98%EC%9D%BC%EC%A0%95-%EA%B4%80%EB%A6%AC-%EC%82%AD%EC%A0%9C-(%EC%8A%B9%ED%98%9C))
+* [POST - 시험일정 시험명 수정 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-%EC%8B%9C%ED%97%98%EC%9D%BC%EC%A0%95-%EC%8B%9C%ED%97%98%EB%AA%85-%EC%88%98%EC%A0%95-(%EC%8A%B9%ED%98%9C))
+* [POST - 시험일정 날짜 수정 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-%EC%8B%9C%ED%97%98%EC%9D%BC%EC%A0%95-%EB%82%A0%EC%A7%9C-%EC%88%98%EC%A0%95-(%EC%8A%B9%ED%98%9C))
