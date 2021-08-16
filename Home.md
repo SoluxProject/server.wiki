@@ -42,3 +42,6 @@
 
 ### TIMER WEEK
 * [GET - 주간 타이머 순위 조회 (서영)](https://github.com/SoluxProject/server/wiki/%5BGET%5D-%EC%A3%BC%EA%B0%84-%ED%83%80%EC%9D%B4%EB%A8%B8-%EC%88%9C%EC%9C%84-%EC%A1%B0%ED%9A%8C-(%EC%84%9C%EC%98%81))
+
+### 시험 일정 관리
+* 
