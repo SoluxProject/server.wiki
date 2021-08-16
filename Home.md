@@ -30,7 +30,7 @@
 * [POST - DDAY 내용 수정 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DDAY-%EB%82%B4%EC%9A%A9-%EC%88%98%EC%A0%95-(%EC%8A%B9%ED%98%9C))
 
 ### DAILY NOTE
-* [GET - DAILYNOTE LIST 조회](https://github.com/SoluxProject/server/wiki/%5BGET%5D-DAILYNOTE-LIST-%EC%A1%B0%ED%9A%8C-(%EC%8A%B9%ED%98%9C))
+* [GET - DAILYNOTE LIST 조회 (승혜)](https://github.com/SoluxProject/server/wiki/%5BGET%5D-DAILYNOTE-LIST-%EC%A1%B0%ED%9A%8C-(%EC%8A%B9%ED%98%9C))
 * [POST - DAILYNOTE 추가 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DAILYNOTE-%EC%B6%94%EA%B0%80-(%EC%8A%B9%ED%98%9C))
 * [POST - DAILYNOTE 삭제 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DAILYNOTE-%EC%82%AD%EC%A0%9C-(%EC%8A%B9%ED%98%9C))
 * [POST - DAILYNOTE 수정 (승혜)](https://github.com/SoluxProject/server/wiki/%5BPOST%5D-DAILYNOTE-%EC%88%98%EC%A0%95-(%EC%8A%B9%ED%98%9C))
